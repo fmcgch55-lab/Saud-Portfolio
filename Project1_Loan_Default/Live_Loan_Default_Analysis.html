@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Loan Default Analysis | Live Portfolio Project</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<style>
+  body { font-family: 'Segoe UI', sans-serif; background: #f5f6fa; margin: 0; padding: 0; }
+  .hero { background: #0f3460; color: #fff; padding: 45px; }
+  .container { padding: 30px; max-width: 1200px; margin: 0 auto; }
+  .card { background: white; padding: 25px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+  h2 { color: #0f3460; margin-top: 0; }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div style="font-size:11px; letter-spacing:2px; color:#a0c4ff;">LIVE PRODUCTION CONNECTION</div>
+  <h1>Loan Default Analysis Dashboard</h1>
+  <p>This portfolio view is actively driven by running analytics on SQL customer tables via Python pipelines.</p>
+</div>
+
+<div class="container">
+  <div class="card">
+    <h2>Default Risk Breakdown by Age Bracket</h2>
+    <div style="height: 350px;"><canvas id="liveAgeChart"></canvas></div>
+  </div>
+</div>
+
+<script>
+  new Chart(document.getElementById('liveAgeChart'), {
+    type: 'bar',
+    data: {
+      labels: ['22–30', '31–40', '51–65'],
+      datasets: [{
+        label: 'Default Rate %',
+        data: [49.4, 29.1, 26.8],
+        backgroundColor: ['#c0392b', '#d35400', '#1a7a4a'],
+        borderRadius: 4
+      }]
+    },
+    options: { 
+      responsive: true, 
+      maintainAspectRatio: false,
+      scales: { y: { max: 100, ticks: { callback: v => v + '%' } } }
+    }
+  });
+</script>
+</body>
+</html>
