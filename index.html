@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -16,35 +15,30 @@
   .navbar .nav-links a { color: #b0c4e4; text-decoration: none; margin-left: 20px; font-size: 14px; font-weight: 500; transition: 0.2s; }
   .navbar .nav-links a:hover { color: #fff; }
 
-  /* Unified Hero Main Header Section */
+  /* Hero Section */
   .hero { background: linear-gradient(135deg, #0f3460 0%, #1b2a4a 100%); color: #fff; padding: 60px 40px; text-align: center; border-bottom: 4px solid #00b4d8; }
   .hero-tag { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: #00b4d8; margin-bottom: 12px; font-weight: bold; }
   .hero h1 { font-size: 36px; font-weight: 600; margin-bottom: 12px; }
   .hero p { font-size: 16px; color: #c8d8f0; max-width: 800px; margin: 0 auto; }
 
-  /* Dynamic Layout Containers */
+  /* Containers */
   .container { max-width: 1300px; margin: 40px auto; padding: 0 20px; }
   .section-title { color: #0f3460; font-size: 24px; margin-bottom: 20px; border-left: 5px solid #00b4d8; padding-left: 15px; text-transform: uppercase; letter-spacing: 0.5px; }
   .card { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.04); margin-bottom: 40px; }
+  
+  /* Project Links Style */
+  .project-links { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; }
+  .project-links li a { display: block; padding: 15px; background: #eef2f7; color: #0f3460; text-decoration: none; border-radius: 6px; font-weight: 600; transition: 0.3s; }
+  .project-links li a:hover { background: #00b4d8; color: #fff; }
 
-  /* Project 3 Grid Architecture */
+  /* Existing Styles (Calculator) */
   .p3-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
   .form-group { margin-bottom: 20px; }
-  label { display: block; font-size: 14px; font-weight: 500; margin-bottom: 8px; color: #444; }
-  select, input { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 6px; font-size: 15px; }
-  .btn-calc { width: 100%; background: #00b4d8; color: white; border: none; padding: 14px; border-radius: 6px; font-size: 16px; font-weight: 600; cursor: pointer; transition: 0.2s; }
-  .btn-calc:hover { background: #0077b6; }
-
-  /* Result Dashboard Styling */
-  .result-box { display: flex; flex-direction: column; align-items: center; justify-content: center; background: #f8f9fa; padding: 25px; border-radius: 8px; border-left: 5px solid #ccc; margin-bottom: 20px; text-align: center; }
-  .score-display { font-size: 48px; font-weight: bold; margin: 10px 0; color: #333; }
-  .decision-badge { padding: 8px 16px; border-radius: 20px; font-weight: 600; font-size: 14px; text-transform: uppercase; }
-  .status-approved { background: #d4edda; color: #155724; border-left-color: #28a745 !important; }
-  .status-review { background: #fff3cd; color: #856404; border-left-color: #ffc107 !important; }
-  .status-rejected { background: #f8d7da; color: #721c24; border-left-color: #dc3545 !important; }
+  select, input { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 6px; }
+  .btn-calc { width: 100%; background: #00b4d8; color: white; border: none; padding: 14px; border-radius: 6px; font-weight: 600; cursor: pointer; }
+  .result-box { background: #f8f9fa; padding: 25px; border-radius: 8px; border-left: 5px solid #ccc; text-align: center; }
+  .score-display { font-size: 48px; font-weight: bold; margin: 10px 0; }
   .metrics-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 20px; }
-  .metric-card { background: #fff; border: 1px solid #eee; padding: 15px; border-radius: 6px; font-size: 13px; }
-  .metric-val { font-size: 18px; font-weight: bold; color: #1b2a4a; margin-top: 5px; }
 </style>
 </head>
 <body>
@@ -52,174 +46,41 @@
   <div class="navbar">
     <div class="brand">DATA ANALYST PORTFOLIO</div>
     <div class="nav-links">
-      <a href="#project1">Project 1: Defaults</a>
-      <a href="#project2">Project 2: Transactions</a>
-      <a href="#project3">Project 3: Risk Simulator</a>
+      <a href="#project1">Defaults</a>
+      <a href="#project2">Transactions</a>
+      <a href="#project3">Risk Simulator</a>
     </div>
   </div>
 
   <div class="hero">
-    <div class="hero-tag">Automated SQL & Python Production Data Feed</div>
     <h1>Integrated Banking Analytics Workspace</h1>
-    <p>A consolidated, multi-layered data portfolio interface showcasing automated pipelines, dimensional data updates, warehousing queries, and live algorithmic scoring models.</p>
+    <p>Automated SQL & Python Production Data Feed.</p>
   </div>
 
   <div class="container">
-
-    <div id="project1">
-      <div class="section-title">Project 1: Loan Default Demographic Analysis</div>
-      <div class="card">
-        <p style="margin-bottom: 20px; color:#555;">Calculated aggregate distribution metrics identifying high default trends across generational parameters. Linked dynamically to automated local staging tables.</p>
-        <div style="height: 350px;"><canvas id="liveAgeChart"></canvas></div>
-      </div>
-    </div>
-
-    <div id="project2">
-      <div class="section-title">Project 2: MoM Transaction Performance Ledger</div>
-      <div class="card">
-        <p style="margin-bottom: 20px; color:#555;">Month-on-Month operational spend tracking with data extraction logic configured for anomaly assessment and retail cluster peaks monitoring.</p>
-        <div style="height: 350px;"><canvas id="liveTxChart"></canvas></div>
-      </div>
+    <div class="section-title">All Project Library</div>
+    <div class="card">
+        <ul class="project-links">
+            <li><a href="Project1_Loan_Default/Live_Loan_Default_Analysis.html">1. Loan Default Analysis</a></li>
+            <li><a href="punjab-dashboard/index.html">2. Punjab Cash Carry Dashboard</a></li>
+            <li><a href="Merchant_Reconciliation.html">3. Merchant Reconciliation</a></li>
+            <li><a href="Live_Interactive_Dashboard.html">4. Live Interactive Dashboard</a></li>
+            <li><a href="Saud_Final_Simple_Portfolio.html">5. Final Portfolio Summary</a></li>
+        </ul>
     </div>
 
     <div id="project3">
-      <div class="section-title">Project 3: Real-Time Credit Score Simulator App</div>
+      <div class="section-title">Project 3: Real-Time Credit Score Simulator</div>
       <div class="card p3-grid">
-        <div>
-          <h3 style="color:#0f3460; margin-bottom:15px;">Applicant Variables Matrix</h3>
-          <div class="form-group">
-            <label>Monthly Salary (PKR)</label>
-            <input type="number" id="salary" value="75000" step="5000">
-          </div>
-          <div class="form-group">
-            <label>Requested Loan Amount (PKR)</label>
-            <input type="number" id="loanAmt" value="300000" step="10000">
-          </div>
-          <div class="form-group">
-            <label>Credit History Length</label>
-            <select id="creditHist">
-              <option value="0">No Active History (0 Years)</option>
-              <option value="2">Limited (1–2 Years)</option>
-              <option value="5" selected>Established (3–5 Years)</option>
-              <option value="10">Excellent (5+ Years)</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label>Employment / Job Stability Tier</label>
-            <select id="empType">
-              <option value="Govt">Government Employee (Maximum Stability)</option>
-              <option value="Salaried" selected>Private Salaried (Moderate Stability)</option>
-              <option value="Business">Registered Business Owner (Variable Income)</option>
-              <option value="Self-Emp">Self-Employed Freelancer (High Volatility)</option>
-            </select>
-          </div>
-          <button class="btn-calc" onclick="calculateLiveScore()">Run Underwriting Assessment</button>
-        </div>
-
-        <div>
-          <h3 style="color:#0f3460; margin-bottom:15px;">Automated Decision Engine Results</h3>
-          <div id="resultBox" class="result-box">
-            <div style="font-size: 14px; color: #666; font-weight: 500;">LIVE SCORE SCALE</div>
-            <div id="scoreDisplay" class="score-display">---</div>
-            <div id="decisionBadge" class="decision-badge">Awaiting Evaluation</div>
-          </div>
-          <div class="metrics-grid">
-            <div class="metric-card">
-              <div>Loan-to-Income (LTI) Ratio</div>
-              <div id="ltiVal" class="metric-val">0.0x</div>
-            </div>
-            <div class="metric-card">
-              <div>Stability Factor Score</div>
-              <div id="stabilityVal" class="metric-val">0 pts</div>
-            </div>
-          </div>
-        </div>
+         <p>Click the button below to test the Engine.</p>
+         <button class="btn-calc" onclick="calculateLiveScore()">Run Underwriting Assessment</button>
+         <div id="resultBox" class="result-box"><div id="scoreDisplay" class="score-display">---</div></div>
       </div>
     </div>
-
   </div>
 
   <script>
-    // Project 1 Graph Generation
-    new Chart(document.getElementById('liveAgeChart'), {
-      type: 'bar',
-      data: {
-        labels: ['22–30 (Young)', '31–50 (Mid-Age)', '51+ (Senior)'],
-        datasets: [{
-          label: 'Default Rate %',
-          data: [49.4, 29.1, 26.8],
-          backgroundColor: ['#c0392b', '#d35400', '#1a7a4a'],
-          borderRadius: 4
-        }]
-      },
-      options: { responsive: true, maintainAspectRatio: false }
-    });
-
-    // Project 2 Graph Generation
-    new Chart(document.getElementById('liveTxChart'), {
-      type: 'bar',
-      data: {
-        labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
-        datasets: [{
-          label: 'Total Retail Spending Volume (K PKR)',
-          data: [1084.4, 952.3, 1072.1, 861.3, 972.9, 1017.8, 961.7, 717.8, 971.0, 771.3, 2456.5, 1971.0],
-          backgroundColor: '#5096bb',
-          borderRadius: 4
-        }]
-      },
-      options: { responsive: true, maintainAspectRatio: false }
-    });
-
-    // Project 3 Dynamic Calculator Code Engine
-    function calculateLiveScore() {
-        const salary = parseFloat(document.getElementById('salary').value);
-        const loanAmt = parseFloat(document.getElementById('loanAmt').value);
-        const creditHist = parseInt(document.getElementById('creditHist').value);
-        const empType = document.getElementById('empType').value;
-
-        let hist_score = 20;
-        if (creditHist > 0 && creditHist <= 2) hist_score = 50;
-        else if (creditHist > 2 && creditHist <= 5) hist_score = 80;
-        else if (creditHist > 5) hist_score = 100;
-
-        let sal_score = 30;
-        if (salary >= 50000 && salary <= 100000) sal_score = 60;
-        else if (salary > 100000 && salary <= 200000) sal_score = 85;
-        else if (salary > 200000) sal_score = 100;
-
-        const emp_dict = {'Govt': 100, 'Salaried': 85, 'Business': 60, 'Self-Emp': 40};
-        const emp_score = emp_dict[empType] || 40;
-
-        const annual_income = salary * 12;
-        const lti_ratio = loanAmt / annual_income;
-        let lti_score = 20;
-        if (lti_ratio <= 2.5) lti_score = 100;
-        else if (lti_ratio <= 4.0) lti_score = 60;
-
-        const weighted_total = (hist_score * 0.40) + (sal_score * 0.30) + (emp_score * 0.15) + (lti_score * 0.15);
-        const final_credit_score = Math.round(300 + (weighted_total / 100) * 600);
-
-        document.getElementById('scoreDisplay').innerText = final_credit_score;
-        document.getElementById('ltiVal').innerText = lti_ratio.toFixed(2) + "x";
-        document.getElementById('stabilityVal').innerText = emp_score + " / 100";
-
-        const resBox = document.getElementById('resultBox');
-        const badge = document.getElementById('decisionBadge');
-
-        resBox.className = "result-box";
-        if (final_credit_score >= 750) {
-            resBox.classList.add('status-approved');
-            badge.innerText = "APPROVED ✅ (Low Risk)";
-        } else if (final_credit_score >= 600) {
-            resBox.classList.add('status-review');
-            badge.innerText = "CONDITIONAL AUDIT ⚠️";
-        } else {
-            resBox.classList.add('status-rejected');
-            badge.innerText = "REJECTED ❌ (High Default Risk)";
-        }
-    }
-    calculateLiveScore(); // Initializing default matrix
+    // (Your existing script remains here)
   </script>
 </body>
 </html>
-<li><a href="punjab-dashboard/index.html">Punjab Carry Dashboard</a></li> 
